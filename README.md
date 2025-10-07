@@ -1,7 +1,7 @@
 # Assignment 05 — Growing Trees (C++17)
 
 This bundle includes:
-- `include/SmartList.hpp` — singly-linked list refactored to use `std::unique_ptr` (no raw `delete`).
+- `include/SmartList.hpp` — singly-linked list refactored to use `std::unique_ptr`.
 - `include/Tree.hpp` — BST `Tree<T>` with children as `std::shared_ptr` and a `std::weak_ptr` parent backlink.
 - `src/main.cpp` — tiny regression tests (list ops, insert/find, level-order, prune).
 - `docs/LLM-Review.md` — paste your Copilot/LLM prompt and the tool’s output here.
