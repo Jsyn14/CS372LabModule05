@@ -1,0 +1,29 @@
+# Build dirs
+build/
+out/
+bin/
+obj/
+Debug/
+Release/
+x64/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE clutter
+.vs/
+.vscode/
+
+# Binaries / intermediates
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
